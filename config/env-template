@@ -1,0 +1,173 @@
+# AI App Environment Variables Template
+# Copy this file to .env in your project root and fill in your actual values
+# NEVER commit .env files to version control!
+
+# =============================================================================
+# AI API CONFIGURATION
+# =============================================================================
+
+# OpenAI Configuration
+OPENAI_API_KEY=your_openai_api_key_here
+OPENAI_MODEL=gpt-4
+OPENAI_MAX_TOKENS=1000
+
+# Anthropic Claude Configuration  
+ANTHROPIC_API_KEY=your_anthropic_api_key_here
+ANTHROPIC_MODEL=claude-3-sonnet-20240229
+
+# Google Gemini Configuration
+GOOGLE_API_KEY=your_google_api_key_here
+GOOGLE_MODEL=gemini-pro
+
+# FAL Configuration
+FAL_KEY=your_fal_api_key_here
+
+# Replicate Configuration
+REPLICATE_API_TOKEN=your_replicate_token_here
+
+# =============================================================================
+# APP CONFIGURATION
+# =============================================================================
+
+# App Environment (development, staging, production)
+NODE_ENV=development
+APP_ENV=development
+
+# API Base URLs
+API_BASE_URL=https://api.yourapp.com
+DEV_API_BASE_URL=http://localhost:3000
+
+# App Store Configuration
+EXPO_PUBLIC_APP_NAME=YourAppName
+EXPO_PUBLIC_APP_VERSION=1.0.0
+EXPO_PUBLIC_BUNDLE_ID=com.yourcompany.yourapp
+
+# =============================================================================
+# ANALYTICS & MONITORING
+# =============================================================================
+
+# Firebase Configuration (if using Firebase)
+FIREBASE_API_KEY=your_firebase_api_key
+FIREBASE_AUTH_DOMAIN=your-project.firebaseapp.com
+FIREBASE_PROJECT_ID=your-project-id
+FIREBASE_STORAGE_BUCKET=your-project.appspot.com
+FIREBASE_MESSAGING_SENDER_ID=123456789
+FIREBASE_APP_ID=1:123456789:web:abcdef123456
+
+# Sentry Configuration (for error tracking)
+SENTRY_DSN=your_sentry_dsn_here
+
+# Google Analytics
+GA_TRACKING_ID=UA-XXXXXXXXX-X
+
+# =============================================================================
+# EXTERNAL SERVICES
+# =============================================================================
+
+# Image/File Storage (if using cloud storage)
+AWS_ACCESS_KEY_ID=your_aws_access_key
+AWS_SECRET_ACCESS_KEY=your_aws_secret_key
+AWS_REGION=us-east-1
+AWS_S3_BUCKET=your-app-assets
+
+# Email Service (if sending emails)
+SENDGRID_API_KEY=your_sendgrid_api_key
+SMTP_HOST=smtp.gmail.com
+SMTP_PORT=587
+SMTP_USER=your_email@gmail.com
+SMTP_PASS=your_app_password
+
+# =============================================================================
+# PAYMENT & MONETIZATION
+# =============================================================================
+
+# Stripe Configuration (if using payments)
+STRIPE_PUBLISHABLE_KEY=pk_test_your_stripe_public_key
+STRIPE_SECRET_KEY=sk_test_your_stripe_secret_key
+
+# RevenueCat Configuration (for subscriptions)
+REVENUECAT_PUBLIC_KEY=your_revenuecat_public_key
+
+# =============================================================================
+# SECURITY & AUTHENTICATION
+# =============================================================================
+
+# JWT Configuration
+JWT_SECRET=your_very_secure_jwt_secret_key_here
+JWT_EXPIRES_IN=7d
+
+# Auth0 Configuration (if using Auth0)
+AUTH0_DOMAIN=your-domain.auth0.com
+AUTH0_CLIENT_ID=your_auth0_client_id
+AUTH0_CLIENT_SECRET=your_auth0_client_secret
+
+# =============================================================================
+# DEVELOPMENT TOOLS
+# =============================================================================
+
+# Debug Configuration
+DEBUG_MODE=true
+ENABLE_LOGGING=true
+LOG_LEVEL=debug
+
+# Expo Development
+EXPO_DEBUG=true
+EXPO_DEVTOOLS=true
+
+# React Native Flipper (for debugging)
+FLIPPER_ENABLED=true
+
+# =============================================================================
+# API RATE LIMITING & QUOTAS
+# =============================================================================
+
+# Rate limiting (requests per minute)
+API_RATE_LIMIT=100
+OPENAI_RATE_LIMIT=60
+ANTHROPIC_RATE_LIMIT=60
+
+# Usage quotas (per user per day)
+DAILY_AI_REQUESTS_FREE=10
+DAILY_AI_REQUESTS_PREMIUM=1000
+
+# =============================================================================
+# FEATURE FLAGS
+# =============================================================================
+
+# Enable/disable features
+ENABLE_OFFLINE_MODE=false
+ENABLE_ANALYTICS=true
+ENABLE_CRASH_REPORTING=true
+ENABLE_PUSH_NOTIFICATIONS=false
+ENABLE_SOCIAL_SHARING=true
+ENABLE_DARK_MODE=true
+
+# =============================================================================
+# PLATFORM SPECIFIC
+# =============================================================================
+
+# iOS Configuration
+IOS_BUNDLE_ID=com.yourcompany.yourapp
+IOS_TEAM_ID=YOUR_TEAM_ID
+
+# Android Configuration
+ANDROID_PACKAGE_NAME=com.yourcompany.yourapp
+ANDROID_KEYSTORE_PASSWORD=your_keystore_password
+
+# =============================================================================
+# NOTES
+# =============================================================================
+
+# How to get API keys:
+# - OpenAI: https://platform.openai.com/api-keys
+# - Anthropic: https://console.anthropic.com/
+# - Google: https://cloud.google.com/docs/authentication/api-keys
+# - FAL: https://fal.ai/dashboard
+# - Replicate: https://replicate.com/account/api-tokens
+
+# Security reminders:
+# 1. Never commit this file to version control
+# 2. Use different keys for development/production
+# 3. Rotate keys regularly
+# 4. Use environment-specific values
+# 5. Enable API key restrictions where possible

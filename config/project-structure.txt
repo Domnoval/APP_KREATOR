@@ -1,0 +1,104 @@
+📁 AI App Project Structure
+===========================
+
+your-app-name/
+├── 📁 src/                          # Source code
+│   ├── 📁 components/               # Reusable UI components
+│   ├── 📁 screens/                  # App screens/pages
+│   ├── 📁 services/                 # API calls and external services
+│   ├── 📁 utils/                    # Helper functions and utilities
+│   ├── 📁 hooks/                    # Custom React hooks
+│   ├── 📁 context/                  # React context providers
+│   ├── 📁 navigation/               # Navigation configuration
+│   └── 📁 constants/                # App constants and configurations
+│
+├── 📁 assets/                       # Static assets
+│   ├── 📁 images/                   # App images and graphics
+│   │   ├── 📁 icons/                # Icon files
+│   │   ├── 📁 screenshots/          # App Store screenshots
+│   │   └── 📁 mockups/              # UI mockups and references
+│   ├── 📁 fonts/                    # Custom fonts
+│   └── 📁 sounds/                   # Audio files (if needed)
+│
+├── 📁 docs/                         # Documentation
+│   ├── 📁 prompts/                  # AI prompts and iterations
+│   │   ├── initial-prompt.md        # First prompt used
+│   │   ├── iteration-01.md          # First set of changes
+│   │   ├── iteration-02.md          # Second set of changes
+│   │   └── final-prompt.md          # Complete final prompt
+│   ├── 📁 api-docs/                 # API documentation
+│   ├── 📁 planning/                 # Project planning documents
+│   │   ├── feature-list.md          # List of features to implement
+│   │   ├── ui-requirements.md       # UI/UX specifications
+│   │   └── testing-checklist.md    # Testing requirements
+│   └── app-requirements.md          # Complete app requirements
+│
+├── 📁 config/                       # Configuration files
+│   ├── 📁 templates/                # Template files
+│   ├── 📁 environments/             # Environment configurations
+│   │   ├── .env.development         # Development environment
+│   │   ├── .env.staging            # Staging environment
+│   │   └── .env.production         # Production environment
+│   └── app-config.json             # App-specific configuration
+│
+├── 📁 scripts/                      # Build and utility scripts
+│   ├── build-icons.sh              # Icon generation script
+│   ├── generate-screenshots.sh     # Screenshot automation
+│   └── deploy.sh                   # Deployment script
+│
+├── 📁 tests/                        # Test files
+│   ├── 📁 unit/                     # Unit tests
+│   ├── 📁 integration/              # Integration tests
+│   └── 📁 e2e/                      # End-to-end tests
+│
+├── 📁 .expo/                        # Expo configuration (auto-generated)
+├── 📁 node_modules/                 # Dependencies (auto-generated)
+│
+├── 📄 package.json                  # NPM dependencies and scripts
+├── 📄 app.json                      # Expo app configuration
+├── 📄 babel.config.js               # Babel configuration
+├── 📄 metro.config.js               # Metro bundler configuration
+├── 📄 .gitignore                    # Git ignore rules
+├── 📄 .env.example                  # Environment variables template
+├── 📄 README.md                     # Project documentation
+├── 📄 CHANGELOG.md                  # Version history
+└── 📄 app-brief.md                  # Generated app brief and requirements
+
+Key File Descriptions:
+======================
+
+📄 app.json - Expo configuration including app name, version, icons, splash screen
+📄 package.json - Dependencies, scripts, and project metadata
+📄 .env.example - Template showing required environment variables
+📄 app-brief.md - Auto-generated from script with all app requirements
+📄 src/App.js - Main app component and navigation setup
+📄 docs/prompts/ - Track all AI prompts for reproducibility
+📄 config/app-config.json - App-specific settings and configurations
+
+Best Practices:
+===============
+
+1. 📝 Document Everything
+   - Keep all prompts in docs/prompts/
+   - Update app-brief.md as requirements change
+   - Maintain changelog for version tracking
+
+2. 🔐 Security
+   - Never commit API keys to git
+   - Use .env files for sensitive data
+   - Follow .gitignore best practices
+
+3. 📱 Mobile Development
+   - Test on real devices regularly
+   - Follow platform-specific guidelines
+   - Optimize for performance and battery usage
+
+4. 🧪 Testing
+   - Write tests for critical functionality
+   - Test API integrations thoroughly
+   - Validate on multiple device sizes
+
+5. 🚀 Deployment
+   - Use staging environment before production
+   - Automate build processes where possible
+   - Prepare App Store assets early

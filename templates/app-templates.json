@@ -1,0 +1,210 @@
+{
+  "templates": [
+    {
+      "id": "photo-ai",
+      "name": "AI Photo Editor",
+      "description": "Photo enhancement and manipulation using AI",
+      "category": "Photo & Video",
+      "apis": ["OpenAI DALL-E", "Replicate", "FAL"],
+      "features": [
+        "Photo upload/camera capture",
+        "AI-powered filters and effects",
+        "Background removal/replacement",
+        "Style transfer",
+        "Image enhancement",
+        "Save and share results"
+      ],
+      "complexity": "medium",
+      "estimatedTime": "2-3 weeks",
+      "monetization": ["Freemium", "Subscription"]
+    },
+    {
+      "id": "chat-assistant",
+      "name": "AI Chat Assistant",
+      "description": "Conversational AI for productivity and assistance",
+      "category": "Productivity",
+      "apis": ["OpenAI GPT", "Anthropic Claude", "Google Gemini"],
+      "features": [
+        "Natural language conversations",
+        "Context awareness",
+        "Chat history",
+        "Voice input/output",
+        "Document analysis",
+        "Task automation"
+      ],
+      "complexity": "medium",
+      "estimatedTime": "2-4 weeks",
+      "monetization": ["Freemium", "Subscription", "Usage-based"]
+    },
+    {
+      "id": "content-generator",
+      "name": "AI Content Creator",
+      "description": "Generate social media content, captions, and posts",
+      "category": "Business",
+      "apis": ["OpenAI GPT", "Anthropic Claude"],
+      "features": [
+        "Text generation for various platforms",
+        "Hashtag suggestions",
+        "Image caption generation",
+        "Brand voice customization",
+        "Content calendar integration",
+        "Multiple format exports"
+      ],
+      "complexity": "low",
+      "estimatedTime": "1-2 weeks",
+      "monetization": ["Subscription", "One-time purchase"]
+    },
+    {
+      "id": "voice-translator",
+      "name": "AI Voice Translator",
+      "description": "Real-time voice translation and conversation",
+      "category": "Education",
+      "apis": ["OpenAI Whisper", "Google Translate", "Azure Speech"],
+      "features": [
+        "Voice recording and transcription",
+        "Real-time translation",
+        "Multiple language support",
+        "Conversation mode",
+        "Offline basic functionality",
+        "Pronunciation guide"
+      ],
+      "complexity": "high",
+      "estimatedTime": "3-5 weeks",
+      "monetization": ["Freemium", "Subscription"]
+    },
+    {
+      "id": "fitness-coach",
+      "name": "AI Fitness Coach",
+      "description": "Personalized workout plans and health tracking",
+      "category": "Health & Fitness",
+      "apis": ["OpenAI GPT", "Custom Health APIs"],
+      "features": [
+        "Personalized workout generation",
+        "Exercise form analysis",
+        "Progress tracking",
+        "Nutrition advice",
+        "Goal setting and monitoring",
+        "Health integrations"
+      ],
+      "complexity": "high",
+      "estimatedTime": "4-6 weeks",
+      "monetization": ["Subscription", "Freemium"]
+    },
+    {
+      "id": "recipe-generator",
+      "name": "AI Recipe Creator",
+      "description": "Generate recipes from ingredients or dietary preferences",
+      "category": "Food & Drink",
+      "apis": ["OpenAI GPT", "Spoonacular API"],
+      "features": [
+        "Ingredient-based recipe generation",
+        "Dietary restriction support",
+        "Cooking instructions",
+        "Nutritional information",
+        "Shopping list creation",
+        "Recipe sharing"
+      ],
+      "complexity": "low",
+      "estimatedTime": "1-2 weeks",
+      "monetization": ["Ad-supported", "Premium recipes"]
+    },
+    {
+      "id": "study-buddy",
+      "name": "AI Study Assistant",
+      "description": "Personalized learning and study help",
+      "category": "Education",
+      "apis": ["OpenAI GPT", "Anthropic Claude"],
+      "features": [
+        "Question answering",
+        "Study plan generation",
+        "Quiz creation",
+        "Document summarization",
+        "Progress tracking",
+        "Multiple subjects support"
+      ],
+      "complexity": "medium",
+      "estimatedTime": "2-3 weeks",
+      "monetization": ["Freemium", "Subscription"]
+    },
+    {
+      "id": "music-generator",
+      "name": "AI Music Creator",
+      "description": "Generate music and melodies using AI",
+      "category": "Entertainment",
+      "apis": ["Replicate", "Suno AI", "Custom Audio APIs"],
+      "features": [
+        "Melody generation",
+        "Lyric creation",
+        "Style customization",
+        "Audio export",
+        "Collaboration features",
+        "Music theory guidance"
+      ],
+      "complexity": "high",
+      "estimatedTime": "4-6 weeks",
+      "monetization": ["Freemium", "Subscription", "Per-generation"]
+    },
+    {
+      "id": "expense-tracker",
+      "name": "AI Expense Analyzer",
+      "description": "Smart expense tracking with AI insights",
+      "category": "Finance",
+      "apis": ["OpenAI GPT", "Receipt scanning APIs"],
+      "features": [
+        "Receipt scanning and parsing",
+        "Expense categorization",
+        "Budget analysis",
+        "Spending insights",
+        "Financial goal tracking",
+        "Export reports"
+      ],
+      "complexity": "medium",
+      "estimatedTime": "2-4 weeks",
+      "monetization": ["Freemium", "Subscription"]
+    },
+    {
+      "id": "story-writer",
+      "name": "AI Story Generator",
+      "description": "Create stories, characters, and narratives",
+      "category": "Entertainment",
+      "apis": ["OpenAI GPT", "Anthropic Claude"],
+      "features": [
+        "Story plot generation",
+        "Character development",
+        "Interactive storytelling",
+        "Multiple genres",
+        "Illustration generation",
+        "Story sharing platform"
+      ],
+      "complexity": "medium",
+      "estimatedTime": "2-3 weeks",
+      "monetization": ["Freemium", "Subscription", "In-app purchases"]
+    }
+  ],
+  "quickStart": [
+    {
+      "id": "simple-text",
+      "name": "Simple Text AI",
+      "description": "Basic text generation - perfect for first-time builders",
+      "complexity": "very-low",
+      "estimatedTime": "3-5 days",
+      "features": ["Text input", "AI response", "Copy result"]
+    },
+    {
+      "id": "image-caption",
+      "name": "Image Caption Generator",
+      "description": "Upload photo, get AI-generated captions",
+      "complexity": "low",
+      "estimatedTime": "1 week",
+      "features": ["Image upload", "Caption generation", "Social sharing"]
+    },
+    {
+      "id": "quote-generator",
+      "name": "Daily Quote AI",
+      "description": "Personalized inspirational quotes",
+      "complexity": "very-low",
+      "estimatedTime": "3-5 days",
+      "features": ["Daily quotes", "Favorites", "Share functionality"]
+    }
+  ]
+}
